@@ -1,0 +1,193 @@
+<resources>
+    <string name="app_name">Cast Voices</string>
+
+    <!-- Navigation -->
+    <string name="nav_browser">المتصفح</string>
+    <string name="nav_media">الوسائط</string>
+    <string name="nav_player">المشغل</string>
+    <string name="nav_cast">بث التلفاز</string>
+
+    <!-- Common -->
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_confirm">تأكيد</string>
+    <string name="action_clear">مسح</string>
+    <string name="action_retry">إعادة المحاولة</string>
+    <string name="action_open">فتح</string>
+    <string name="action_paste">لصق</string>
+    <string name="action_dismiss">إخفاء</string>
+    <string name="status_ready">جاهز</string>
+    <string name="status_active">نشط</string>
+    <string name="status_unavailable">غير متوفر</string>
+
+    <!-- Browser Screen -->
+    <string name="browser_address_hint">ابحث أو أدخل رابط الموقع…</string>
+    <string name="browser_back">رجوع</string>
+    <string name="browser_forward">تقدم</string>
+    <string name="browser_reload">تحديث</string>
+    <string name="browser_stop">إيقاف</string>
+    <string name="browser_home">صفحة البداية</string>
+    <string name="browser_desktop_mode">عرض سطح المكتب</string>
+    <string name="browser_mobile_mode">عرض الجوال</string>
+    <string name="browser_home_title">تصفح وابث مباشرة</string>
+    <string name="browser_home_subtitle">أدخل عنوان موقع أو عبارة بحث. يمكنك تشغيل روابط الفيديو أو الصوت القابلة للتشغيل المكتشفة في الصفحة أو بثها مباشرة إلى التلفاز.</string>
+    <string name="browser_recent_title">الصفحات الأخيرة</string>
+    <string name="browser_recent_empty">ستظهر هنا الصفحات التي تزورها فقط. لا توجد مكتبات أفلام أو قوائم معدة مسبقاً.</string>
+    <string name="browser_direct_url_cta">فتح رابط بث مباشر</string>
+    <string name="browser_stream_detected">تم اكتشاف بث</string>
+    <string name="browser_stream_play">تشغيل</string>
+    <string name="browser_stream_cast">بث</string>
+    <string name="browser_streams_sheet_title">الوسائط المكتشفة في الصفحة</string>
+    <string name="browser_streams_note">يمكن تشغيل أو بث الروابط المباشرة غير المشفرة فقط. لا يتم دعم المحتوى المحمي بـ DRM أو تنزيل الفيديوهات.</string>
+    <string name="browser_ssl_secure">اتصال آمن HTTPS</string>
+    <string name="browser_ssl_insecure">اتصال غير مشفر HTTP</string>
+    <string name="browser_search_chip_label">البحث عبر %1$s</string>
+    <string name="browser_share_title">Cast Voices</string>
+    <string name="browser_clear_history_done">تم مسح سجل المتصفح والذاكرة المؤقتة</string>
+    <string name="browser_no_streams">لم يتم اكتشاف روابط بث قابلة للتشغيل في هذه الصفحة بعد. شغّل الفيديو في الصفحة ليتم رصد الرابط.</string>
+    <string name="browser_blob_stream_note">تستخدم هذه الصفحة مشغلاً مجزأً (blob/MSE) أو محمياً. لا يدعم التطبيق استخراج أو بث الروابط المشفرة أو المؤقتة.</string>
+    <string name="browser_casting_continue_chip">يبث إلى %1$s · تصفح بحرية</string>
+    <string name="browser_error_loading">تعذر تحميل الصفحة: %1$s</string>
+    <string name="browser_url_copied_hint">الرابط جاهز</string>
+    <string name="browser_more_menu">خيارات إضافية</string>
+    <string name="browser_open_media_list">فتح قائمة الوسائط المكتشفة</string>
+    <string name="browser_switch_language_menu">Switch to English</string>
+    <string name="browser_search_cta">انتقال</string>
+    <string name="browser_connect_tv_tile">توصيل التلفاز</string>
+    <string name="browser_connect_tv_idle">ابحث عبر Wi-Fi</string>
+    <string name="browser_detected_media_tile">الوسائط المكتشفة</string>
+    <string name="browser_detected_media_idle">لا توجد روابط بعد</string>
+    <string name="browser_new_media_banner">اضغط لعرض الوسائط المكتشفة (%1$d)</string>
+
+    <!-- Detected Media Screen -->
+    <string name="media_screen_title">الوسائط المكتشفة</string>
+    <string name="media_count_subtitle">%1$d رابط جاهز</string>
+    <string name="media_subtitle_idle">روابط البث القابلة للتشغيل من الصفحات</string>
+    <string name="media_clear_list">مسح القائمة</string>
+    <string name="media_connected_to_banner">جاهز للبث إلى %1$s</string>
+    <string name="media_open_page_btn">فتح الصفحة</string>
+    <string name="media_filter_all">الكل (%1$d)</string>
+    <string name="media_filter_video">فيديو (%1$d)</string>
+    <string name="media_filter_audio">صوت (%1$d)</string>
+    <string name="media_empty_title">لا توجد وسائط مكتشفة حالياً</string>
+    <string name="media_empty_subtitle">افتح صفحة ويب وشغّل الفيديو أو الصوت بداخلها. سيلتقط Cast Voices الروابط المباشرة غير المشفرة هنا لتشغيلها أو بثها إلى التلفاز.</string>
+    <string name="media_filter_empty_title">لا توجد نتائج لهذا التصنيف</string>
+    <string name="media_filter_empty_subtitle">اختر «الكل» لعرض جميع الروابط المكتشفة في الصفحة.</string>
+    <string name="media_direct_url_short">رابط مباشر</string>
+    <string name="media_cast_now_btn">بث الآن</string>
+    <string name="media_copy_url">نسخ رابط البث</string>
+    <string name="media_url_copied_toast">تم نسخ رابط البث</string>
+
+    <!-- Player Screen -->
+    <string name="player_title">التحكم بالتشغيل</string>
+    <string name="player_empty_title">لا يوجد وسائط نشطة</string>
+    <string name="player_empty_subtitle">افتح صفحة تحتوي على فيديو أو صوت قابل للتشغيل من المتصفح، أو الصق رابط بث مباشر (.mp4, .m3u8, .mpd, .mp3).</string>
+    <string name="player_enter_url_btn">تحميل رابط بث</string>
+    <string name="player_open_browser_btn">فتح المتصفح</string>
+    <string name="player_url_dialog_title">تحميل رابط بث مباشر</string>
+    <string name="player_url_dialog_hint">https://example.com/stream.m3u8</string>
+    <string name="player_url_dialog_title_hint">عنوان اختياري</string>
+    <string name="player_url_invalid">يرجى إدخال رابط بث صحيح يبدأ بـ http:// أو https://</string>
+    <string name="player_play">تشغيل</string>
+    <string name="player_pause">إيقاف مؤقت</string>
+    <string name="player_seek_back">تراجع 10 ثوانٍ</string>
+    <string name="player_seek_forward">تقديم 10 ثوانٍ</string>
+    <string name="player_stop">إيقاف التشغيل</string>
+    <string name="player_mute">كتم الصوت</string>
+    <string name="player_unmute">إلغاء الكتم</string>
+    <string name="player_speed">السرعة %1$s</string>
+    <string name="player_buffering">جاري التحميل…</string>
+    <string name="player_playing_local">يعمل على الجهاز</string>
+    <string name="player_casting_to">يبث الآن إلى %1$s</string>
+    <string name="player_bg_service_label">خدمة التشغيل في الخلفية</string>
+    <string name="player_bg_service_active">خدمة الوسائط الأمامية نشطة. يستمر التشغيل عند التنقل بين التطبيقات أو قفل الشاشة.</string>
+    <string name="player_bg_service_idle">تعمل تلقائياً عند تشغيل الوسائط باستخدام Android Media3 MediaSessionService.</string>
+    <string name="player_error_prefix">خطأ في التشغيل: %1$s</string>
+    <string name="player_live_stream">مباشر</string>
+    <string name="player_cast_action">إرسال للتلفاز</string>
+    <string name="player_background_notif_btn">تفعيل الإشعارات</string>
+    <string name="player_notif_permission_granted">تم تفعيل إشعارات الوسائط</string>
+    <string name="player_notif_permission_denied">الإشعارات معطلة؛ سيستمر التشغيل عبر الخدمة الأمامية</string>
+    <string name="player_source_label">المصدر النشط</string>
+    <string name="player_unknown_media">بث وسائط من الويب</string>
+    <string name="player_status_playing">قيد التشغيل</string>
+    <string name="player_status_paused">متوقف مؤقتاً</string>
+    <string name="player_status_buffering">جاري التحميل…</string>
+    <string name="player_status_loading">جاري التجهيز…</string>
+    <string name="player_status_stopped">متوقف</string>
+    <string name="player_status_ended">انتهى</string>
+    <string name="player_status_idle">جاهز</string>
+    <string name="player_volume_label">مستوى الصوت</string>
+    <string name="player_subtitles_btn">الترجمة</string>
+    <string name="player_audio_track_btn">الصوت</string>
+    <string name="player_subtitles_title">مسار الترجمة</string>
+    <string name="player_audio_tracks_title">المسار الصوتي</string>
+    <string name="player_track_off">إيقاف</string>
+    <string name="player_no_subtitles_available">لا توجد مسارات ترجمة قابلة للاختيار لهذا البث.</string>
+    <string name="player_no_audio_tracks_available">لا توجد مسارات صوتية إضافية لهذا البث.</string>
+    <string name="player_tracks_dlna_unsupported">بروتوكول DLNA/UPnP لا يدعم تبديل الترجمة أو المسار الصوتي أثناء البث على معظم أجهزة التلفاز. استخدم Chromecast أو التشغيل المحلي عند توفره.</string>
+    <string name="player_open_player_btn">فتح المشغل</string>
+    <string name="player_volume_unsupported">هذا التلفاز لا يوفر تحكماً بمستوى الصوت عبر UPnP RenderingControl.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notification_channel_name">تشغيل الوسائط</string>
+    <string name="notification_channel_desc">أدوات التحكم في التشغيل بالخلفية لتطبيق Cast Voices</string>
+
+    <!-- Cast TV Screen -->
+    <string name="cast_screen_title">البث إلى التلفاز</string>
+    <string name="cast_hero_idle_title">جاهز للبث</string>
+    <string name="cast_hero_idle_subtitle">ابحث في شبكة Wi-Fi عن أجهزة Chromecast و DLNA الحقيقية.</string>
+    <string name="cast_hero_scanning_title">جاري البحث في الشبكة…</string>
+    <string name="cast_hero_scanning_subtitle">يتم الفحص عبر Google Cast MediaRouter و DLNA SSDP multicast (239.255.255.250:1900).</string>
+    <string name="cast_hero_connected_title">متصل بـ %1$s</string>
+    <string name="cast_hero_connected_subtitle">جلسة البث نشطة عبر %1$s</string>
+    <string name="cast_scan_btn">بحث عن أجهزة التلفاز</string>
+    <string name="cast_stop_scan_btn">إيقاف البحث</string>
+    <string name="cast_system_picker_btn">محدد النظام</string>
+    <string name="cast_filter_all">الكل</string>
+    <string name="cast_filter_chromecast">Chromecast</string>
+    <string name="cast_filter_dlna">DLNA</string>
+    <string name="cast_devices_header">الأجهزة المكتشفة (%1$d)</string>
+    <string name="cast_connect_btn">اتصال</string>
+    <string name="cast_disconnect_btn">قطع الاتصال</string>
+    <string name="cast_send_current_btn">بث الوسائط الحالية</string>
+    <string name="cast_connected_badge">متصل</string>
+    <string name="cast_connecting_badge">جاري الاتصال…</string>
+    <string name="cast_empty_title">لم يتم العثور على أجهزة تلفاز</string>
+    <string name="cast_empty_wifi">تأكد من اتصال الهاتف والتلفاز بنفس شبكة Wi-Fi، وتعطيل عزل الأجهزة (AP isolation)، وتفعيل Chromecast أو DLNA/UPnP على التلفاز.</string>
+    <string name="cast_empty_no_wifi">لا يوجد اتصال Wi-Fi نشط. اتصل بشبكة Wi-Fi محلية لاكتشاف أجهزة Chromecast و DLNA.</string>
+    <string name="cast_empty_filtered">لم يستجب أي جهاز %1$s أثناء البحث.</string>
+    <string name="cast_diagnostics_title">حالة البروتوكولات</string>
+    <string name="cast_diag_chromecast">حزمة Google Cast</string>
+    <string name="cast_diag_dlna">محرك DLNA / UPnP SSDP</string>
+    <string name="cast_diag_wifi">شبكة Wi-Fi المحلية</string>
+    <string name="cast_diag_cast_ready">مهيأ وجاهز للاستماع</string>
+    <string name="cast_diag_cast_unavailable">خدمات Google Play غير متوفرة على هذا الجهاز</string>
+    <string name="cast_diag_dlna_ready">جاهز (MulticastSocket)</string>
+    <string name="cast_diag_dlna_scanning">جاري إرسال طلب SSDP M-SEARCH…</string>
+    <string name="cast_diag_wifi_connected">متصل (%1$s)</string>
+    <string name="cast_diag_wifi_disconnected">غير متصل</string>
+    <string name="cast_remote_controls_title">التحكم عن بُعد بالتلفاز</string>
+    <string name="cast_volume_label">مستوى صوت التلفاز</string>
+    <string name="cast_no_media_to_cast">حمّل رابط بث مباشر أو اكتشف فيديو في المتصفح أولاً، ثم أرسله إلى التلفاز.</string>
+    <string name="cast_error_prefix">خطأ في البث: %1$s</string>
+    <string name="cast_sent_to_device">تم إرسال البث إلى %1$s</string>
+    <string name="cast_disconnected_msg">تم قطع الاتصال بالتلفاز</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_lang_system">النظام</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_ar">العربية</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="settings_theme_dark">داكن (أزرق وأسود)</string>
+    <string name="settings_theme_light">فاتح (أبيض وأزرق)</string>
+    <string name="settings_theme_system">النظام</string>
+    <string name="settings_search_engine">محرك البحث</string>
+    <string name="settings_desktop_ua">تفعيل عرض سطح المكتب افتراضياً</string>
+    <string name="settings_clear_browser">مسح سجل المتصفح والذاكرة المؤقتة</string>
+    <string name="settings_version_info">Cast Voices v1.0 · Android 9+ · Media3 + Cast + DLNA</string>
+    <string name="settings_policy_note">بدون تنزيل فيديوهات، بدون مكتبات أفلام، وبدون أجهزة تلفاز وهمية.</string>
+</resources>

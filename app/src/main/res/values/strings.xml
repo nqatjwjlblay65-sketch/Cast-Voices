@@ -1,0 +1,193 @@
+<resources>
+    <string name="app_name">Cast Voices</string>
+
+    <!-- Navigation -->
+    <string name="nav_browser">Browser</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_player">Player</string>
+    <string name="nav_cast">Cast TV</string>
+
+    <!-- Common -->
+    <string name="action_settings">Settings</string>
+    <string name="action_close">Close</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_open">Open</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_dismiss">Dismiss</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_active">Active</string>
+    <string name="status_unavailable">Unavailable</string>
+
+    <!-- Browser Screen -->
+    <string name="browser_address_hint">Search or enter website URL…</string>
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_stop">Stop</string>
+    <string name="browser_home">Start page</string>
+    <string name="browser_desktop_mode">Desktop site</string>
+    <string name="browser_mobile_mode">Mobile site</string>
+    <string name="browser_home_title">Browse &amp; Cast Directly</string>
+    <string name="browser_home_subtitle">Enter a web address or search query. Playable HTML5 video or audio streams detected on a page can be played locally or sent straight to your TV.</string>
+    <string name="browser_recent_title">Recent Pages</string>
+    <string name="browser_recent_empty">Pages you visit will appear here. No catalogs or preloaded libraries.</string>
+    <string name="browser_direct_url_cta">Open Direct Stream URL</string>
+    <string name="browser_stream_detected">Stream detected</string>
+    <string name="browser_stream_play">Play</string>
+    <string name="browser_stream_cast">Cast</string>
+    <string name="browser_streams_sheet_title">Detected Streams on Page</string>
+    <string name="browser_streams_note">Only unencrypted, directly accessible media URLs can be played or cast. DRM-protected streams and downloads are not supported.</string>
+    <string name="browser_ssl_secure">Secure HTTPS connection</string>
+    <string name="browser_ssl_insecure">Unencrypted HTTP connection</string>
+    <string name="browser_search_chip_label">Search with %1$s</string>
+    <string name="browser_share_title">Cast Voices</string>
+    <string name="browser_clear_history_done">Browser history and cache cleared</string>
+    <string name="browser_no_streams">No playable stream URLs detected on this page yet. Start playing a video on the page to inspect its stream.</string>
+    <string name="browser_blob_stream_note">This page uses a segmented blob/MSE or protected web player. Direct extraction or casting of encrypted/blob streams is not supported.</string>
+    <string name="browser_casting_continue_chip">Casting to %1$s · Browse freely</string>
+    <string name="browser_error_loading">Unable to load page: %1$s</string>
+    <string name="browser_url_copied_hint">URL ready</string>
+    <string name="browser_more_menu">More options</string>
+    <string name="browser_open_media_list">Open detected media list</string>
+    <string name="browser_switch_language_menu">Switch to العربية</string>
+    <string name="browser_search_cta">Go</string>
+    <string name="browser_connect_tv_tile">Connect TV</string>
+    <string name="browser_connect_tv_idle">Scan Wi-Fi devices</string>
+    <string name="browser_detected_media_tile">Detected Media</string>
+    <string name="browser_detected_media_idle">No streams yet</string>
+    <string name="browser_new_media_banner">Tap to view detected media (%1$d)</string>
+
+    <!-- Detected Media Screen -->
+    <string name="media_screen_title">Detected Media</string>
+    <string name="media_count_subtitle">%1$d stream(s) ready</string>
+    <string name="media_subtitle_idle">Playable streams from webpages</string>
+    <string name="media_clear_list">Clear list</string>
+    <string name="media_connected_to_banner">Ready to cast to %1$s</string>
+    <string name="media_open_page_btn">Open Page</string>
+    <string name="media_filter_all">All (%1$d)</string>
+    <string name="media_filter_video">Video (%1$d)</string>
+    <string name="media_filter_audio">Audio (%1$d)</string>
+    <string name="media_empty_title">No Playable Media Detected</string>
+    <string name="media_empty_subtitle">Browse a webpage and start playing its video or audio. Cast Voices automatically captures direct HTTP/HTTPS streams here for local playback or TV casting.</string>
+    <string name="media_filter_empty_title">No Matches in This Filter</string>
+    <string name="media_filter_empty_subtitle">Switch back to All to view every detected stream on this page.</string>
+    <string name="media_direct_url_short">Direct URL</string>
+    <string name="media_cast_now_btn">Cast Now</string>
+    <string name="media_copy_url">Copy stream URL</string>
+    <string name="media_url_copied_toast">Stream URL copied to clipboard</string>
+
+    <!-- Player Screen -->
+    <string name="player_title">Playback Controls</string>
+    <string name="player_empty_title">No Active Media</string>
+    <string name="player_empty_subtitle">Open a page with a playable video or audio stream in the Browser, or paste a direct stream URL (.mp4, .m3u8, .mpd, .mp3).</string>
+    <string name="player_enter_url_btn">Load Stream URL</string>
+    <string name="player_open_browser_btn">Open Browser</string>
+    <string name="player_url_dialog_title">Load Direct Stream URL</string>
+    <string name="player_url_dialog_hint">https://example.com/stream.m3u8</string>
+    <string name="player_url_dialog_title_hint">Optional title</string>
+    <string name="player_url_invalid">Please enter a valid http:// or https:// stream URL</string>
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_seek_back">Seek back 10 seconds</string>
+    <string name="player_seek_forward">Seek forward 10 seconds</string>
+    <string name="player_stop">Stop playback</string>
+    <string name="player_mute">Mute</string>
+    <string name="player_unmute">Unmute</string>
+    <string name="player_speed">Speed %1$s</string>
+    <string name="player_buffering">Buffering…</string>
+    <string name="player_playing_local">Playing on device</string>
+    <string name="player_casting_to">Casting to %1$s</string>
+    <string name="player_bg_service_label">Background Playback Service</string>
+    <string name="player_bg_service_active">Foreground media service is running. Playback continues when you switch apps or lock the screen.</string>
+    <string name="player_bg_service_idle">Starts automatically when you play media using Android Media3 MediaSessionService.</string>
+    <string name="player_error_prefix">Playback error: %1$s</string>
+    <string name="player_live_stream">LIVE</string>
+    <string name="player_cast_action">Send to TV</string>
+    <string name="player_background_notif_btn">Allow Notifications</string>
+    <string name="player_notif_permission_granted">Media notifications enabled</string>
+    <string name="player_notif_permission_denied">Notifications disabled; playback still runs in foreground service</string>
+    <string name="player_source_label">Active Source</string>
+    <string name="player_unknown_media">Web Media Stream</string>
+    <string name="player_status_playing">Playing</string>
+    <string name="player_status_paused">Paused</string>
+    <string name="player_status_buffering">Buffering…</string>
+    <string name="player_status_loading">Loading…</string>
+    <string name="player_status_stopped">Stopped</string>
+    <string name="player_status_ended">Ended</string>
+    <string name="player_status_idle">Ready</string>
+    <string name="player_volume_label">Volume</string>
+    <string name="player_subtitles_btn">Subtitles</string>
+    <string name="player_audio_track_btn">Audio</string>
+    <string name="player_subtitles_title">Subtitle Track</string>
+    <string name="player_audio_tracks_title">Audio Track</string>
+    <string name="player_track_off">Off</string>
+    <string name="player_no_subtitles_available">No selectable subtitle tracks reported for this stream.</string>
+    <string name="player_no_audio_tracks_available">No alternate audio tracks reported for this stream.</string>
+    <string name="player_tracks_dlna_unsupported">Standard DLNA/UPnP AVTransport does not expose runtime subtitle or audio track switching on most TVs. Use Chromecast or local playback when available.</string>
+    <string name="player_open_player_btn">Open Player</string>
+    <string name="player_volume_unsupported">This TV does not expose UPnP RenderingControl volume.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notification_channel_name">Media Playback</string>
+    <string name="notification_channel_desc">Controls for active background playback in Cast Voices</string>
+
+    <!-- Cast TV Screen -->
+    <string name="cast_screen_title">TV Casting</string>
+    <string name="cast_hero_idle_title">Ready to Cast</string>
+    <string name="cast_hero_idle_subtitle">Scan your Wi-Fi network for real Chromecast and DLNA smart TVs.</string>
+    <string name="cast_hero_scanning_title">Scanning Network…</string>
+    <string name="cast_hero_scanning_subtitle">Searching via Google Cast MediaRouter and DLNA SSDP multicast (239.255.255.250:1900).</string>
+    <string name="cast_hero_connected_title">Connected to %1$s</string>
+    <string name="cast_hero_connected_subtitle">Remote session active via %1$s</string>
+    <string name="cast_scan_btn">Scan for TVs</string>
+    <string name="cast_stop_scan_btn">Stop Scan</string>
+    <string name="cast_system_picker_btn">System Cast Picker</string>
+    <string name="cast_filter_all">All</string>
+    <string name="cast_filter_chromecast">Chromecast</string>
+    <string name="cast_filter_dlna">DLNA</string>
+    <string name="cast_devices_header">Discovered Devices (%1$d)</string>
+    <string name="cast_connect_btn">Connect</string>
+    <string name="cast_disconnect_btn">Disconnect</string>
+    <string name="cast_send_current_btn">Cast Current Stream</string>
+    <string name="cast_connected_badge">Connected</string>
+    <string name="cast_connecting_badge">Connecting…</string>
+    <string name="cast_empty_title">No TVs Found Yet</string>
+    <string name="cast_empty_wifi">Make sure your phone and TV are on the same Wi-Fi network, AP isolation is disabled, and Chromecast or DLNA/UPnP rendering is enabled on the TV.</string>
+    <string name="cast_empty_no_wifi">No active Wi-Fi connection detected. Connect to a local Wi-Fi network to discover Chromecast and DLNA receivers.</string>
+    <string name="cast_empty_filtered">No %1$s devices responded during the scan.</string>
+    <string name="cast_diagnostics_title">Protocol Status</string>
+    <string name="cast_diag_chromecast">Google Cast SDK</string>
+    <string name="cast_diag_dlna">DLNA / UPnP SSDP Engine</string>
+    <string name="cast_diag_wifi">Wi-Fi LAN</string>
+    <string name="cast_diag_cast_ready">Initialized &amp; listening</string>
+    <string name="cast_diag_cast_unavailable">Google Play services unavailable on this device</string>
+    <string name="cast_diag_dlna_ready">Ready (MulticastSocket)</string>
+    <string name="cast_diag_dlna_scanning">Sending SSDP M-SEARCH…</string>
+    <string name="cast_diag_wifi_connected">Connected (%1$s)</string>
+    <string name="cast_diag_wifi_disconnected">Disconnected</string>
+    <string name="cast_remote_controls_title">Remote TV Controls</string>
+    <string name="cast_volume_label">TV Volume</string>
+    <string name="cast_no_media_to_cast">Load a playable stream URL or detect a video in the Browser first, then cast it to your TV.</string>
+    <string name="cast_error_prefix">Cast error: %1$s</string>
+    <string name="cast_sent_to_device">Sent stream to %1$s</string>
+    <string name="cast_disconnected_msg">Disconnected from TV</string>
+
+    <!-- Settings Sheet -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_system">System</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_ar">العربية</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_dark">Dark (Obsidian Blue)</string>
+    <string name="settings_theme_light">Light (Crisp White)</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_search_engine">Search Engine</string>
+    <string name="settings_desktop_ua">Default Desktop User-Agent</string>
+    <string name="settings_clear_browser">Clear Browser History &amp; Cache</string>
+    <string name="settings_version_info">Cast Voices v1.0 · Android 9+ · Media3 + Cast + DLNA</string>
+    <string name="settings_policy_note">No video downloading, no movie libraries, and no simulated TV devices.</string>
+</resources>
